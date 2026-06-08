@@ -35,3 +35,43 @@ body {
     grid-area: main;
     background-color: #e2e8f0;
 }
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: #1992d4;
+    color: white;
+
+    display: grid;
+
+    grid-template-rows:
+        auto
+        auto
+        auto
+        1fr;
+
+    gap: 50px;
+
+    padding: 20px;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.nav {
+    display: grid;
+    gap: 20px;
+}
+
+.settings {
+    display: grid;
+    gap: 20px;
+}
+
+.nav div,
+.settings div {
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
