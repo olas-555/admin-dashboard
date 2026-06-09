@@ -214,3 +214,79 @@ body {
 
     min-height: 250px;
 }
+.sidebar {
+    grid-area: sidebar;
+    background-color: #1992d4;
+    color: white;
+
+    display: grid;
+    grid-template-rows:   auto 1fr auto;
+    gap: 20px;
+    padding: 20px;
+
+    height: 100vh;
+}
+
+.logo {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.logo img {
+    width: 40px;
+}
+
+.nav-item {
+    display: grid;
+    grid-template-columns: 24px 1fr;
+    align-items: center;
+
+    gap: 15px;
+
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.nav-item img {
+    width: 24px;
+    height: 24px;
+}
+
+.nav-item:hover {
+    opacity: 0.8;
+}
+
+.settings {
+    display: grid;
+    gap: 12px;
+}
+.nav {
+    display: grid;
+    gap: 20px;
+}
+.card {
+    background: white;
+
+    border-left: 8px solid #f0b429;
+
+    border-radius: 8px;
+
+    padding: 25px;
+
+    min-height: 220px;
+
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+.card p {
+    color: #666;
+
+    margin-top: 10px;
+
+    line-height: 1.5;
+}
